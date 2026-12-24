@@ -1,0 +1,76 @@
+{
+  "id": "mark12-P72-e3",
+  "job": 750,
+  "trained_on": "2026-12-14",
+  "file": "models/mark12-p72-e3-750.npz",
+  "bytes": 955780,
+  "sha256": "b039d63711f7296b9d363d2db8ca4fb79c932b84e623e41d0b408cebd3b87d8f",
+  "arrays": {
+    "W": {
+      "shape": [
+        2147,
+        16,
+        16
+      ],
+      "dtype": "<f2",
+      "sha256_c_order": "2d1e61685051a2513eadda4c72cd0863ea3ec28879a0e93817c0c41dcda2d001"
+    },
+    "W_offsets": {
+      "shape": [
+        2147
+      ],
+      "dtype": "<u4",
+      "sha256_c_order": "c7f62fb5fb3a47f61e46429a082440bdde20011d98069628ca9b0bcb88754b29"
+    },
+    "B": {
+      "shape": [
+        91,
+        16
+      ],
+      "dtype": "<f2",
+      "sha256_c_order": "843d0468c604235af00eb8c8b270ed782dcbebb5c4b173a4bf2784aa2ff4f118"
+    },
+    "B_offsets": {
+      "shape": [
+        91
+      ],
+      "dtype": "<u4",
+      "sha256_c_order": "145379ef7b39e48c04e74c4bccd214c36856ef009b4f1472cb92dcd735422c37"
+    }
+  },
+  "offsets": "Byte offsets in the complete 750 PCNN resource, zero-based. Each row matches the same index in its offset array.",
+  "fp16_count": 551088,
+  "inactive_zero_lanes": 37440,
+  "changed_fp16_vs_base": 508050,
+  "base_resource": {
+    "name": "Z9 5.32 PCNN 750",
+    "bytes": 1130288,
+    "sha256": "a80116d8b84c4a826ac666a62e8c374f1ac1a1d2169a5ad109edc30da42feb48"
+  },
+  "target_resource": {
+    "name": "mark12-750.pcnn",
+    "bytes": 1130288,
+    "sha256": "f03dbbc858474cb0ed955e4870a72a4f17cc0f53763f9220a7df32487011463b",
+    "body_sha256": "7e4dd935385966d8a6dcef7c008597e6b5e3f924d8a05fb8d2c6fe764943884e"
+  },
+  "input": {
+    "width": 384,
+    "height": 256,
+    "channels": "RGB",
+    "scale": "uint8 / 256"
+  },
+  "output_chw": [
+    [
+      26,
+      16,
+      24
+    ],
+    [
+      26,
+      8,
+      12
+    ]
+  ],
+  "class_0": "Visible foot region",
+  "qualification": "Offline research only"
+}

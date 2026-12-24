@@ -1,0 +1,13 @@
+# Keep proprietary inputs, generated resources and local environments off Git.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/ACKNOWLEDGMENTS.md
+!/CITATION.cff
+!/SHA256SUMS
+!/mark12.py
+!/models/
+!/models/mark12-p72-e3-750.npz
+!/models/model.json
